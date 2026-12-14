@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gruhastha – All-in-One Household Management</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('gruhastha_theme') || localStorage.getItem('grihastha_theme') || 'dark';
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark', 'extra-dark');
+          } else if (saved === 'extra-dark') {
+            root.classList.add('dark', 'extra-dark');
+          } else {
+            root.classList.add('dark');
+            root.classList.remove('extra-dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-neutral-50 text-neutral-950 dark:bg-[#0D0F14] dark:text-[#F3F3F4] min-h-screen antialiased selection:bg-neutral-500/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
