@@ -9,6 +9,7 @@ venv/
 # PyInstaller build artifacts & local DB
 build/
 dist/
+installer/*.exe
 *.db
 *.db.bak
 uploads/
